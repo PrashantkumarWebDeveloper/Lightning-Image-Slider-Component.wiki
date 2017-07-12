@@ -54,11 +54,7 @@ Example:
 
  **Required:** No
 
- **Default Value:** {                 
-                       'large' : '600px',
-                       'medium': '400px',
-                       'small' : '300px'
-                     }
+ **Default Value:** {   'large' : '600px', 'medium': '400px', 'small' : '300px' }
 
  **Description:** Height of slider in pixels for large device(min-width:992px), medium device(min-width: 768px) and (max-width: 992px), small dvices(max-width: 768px).
 
