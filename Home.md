@@ -40,7 +40,7 @@ Example:
 
 **Possible values are:** 'horizontal-slide', 'vertical-slide', 'fade', 'popup', 'merge'.
 
-### Name: showCaption### 
+### Name: showCaption ### 
  **Type:** Boolean
 
  **Required:** No
@@ -49,7 +49,7 @@ Example:
 
  **Description:** Controls caption visibility.
 
-### Name: height### 
+### Name: height ### 
  **Type:** sObject
 
  **Required:** No
@@ -62,7 +62,7 @@ Example:
 
  **Description:** Height of slider in pixels for large device(min-width:992px), medium device(min-width: 768px) and (max-width: 992px), small dvices(max-width: 768px).
 
-### Name: autoMove### 
+### Name: autoMove ### 
  **Type:** Boolean
 
  **Required:** No
@@ -70,7 +70,7 @@ Example:
  **Default Value:** true
 
  **Description:** Controls auto sliding after provided duration.
-### Name: circular### 
+### Name: circular ### 
  **Type:** Boolean
 
  **Required:** No
@@ -79,7 +79,7 @@ Example:
 
  **Description:** Controls whether slides will go to the first slide after reaching the end.
 
-### Name: circular### 
+### Name: circular ### 
  **Type:** Boolean
 
  **Required:** No
@@ -88,7 +88,7 @@ Example:
 
  **Description:** Controls whether slides will go to the first slide after reaching the end or not.
 
-### Name: defaultDirection### 
+### Name: defaultDirection ### 
  **Type:** String
 
  **Required:** No
